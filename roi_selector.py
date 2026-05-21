@@ -1,20 +1,3 @@
-"""
-roi_selector.py  —  Polygon ROI / Restricted Zone Selector
-============================================================
-Standalone module. main.py imports this only when --roi flag is passed.
-To exclude: simply don't pass --roi. No changes needed in main.py.
-
-Usage from main.py:
-    python main.py --source video.mp4 --roi
-
-Controls (in the ROI window):
-    Left-click   : Add polygon point
-    Right-click  : Undo last point
-    ENTER        : Confirm polygon (needs ≥ 3 points)
-    R            : Reset / clear all points
-    ESC          : Skip ROI (ROI disabled for this run)
-"""
-
 import cv2
 import numpy as np
 
